@@ -1,8 +1,6 @@
-mod parsing;
-
 use clap::Parser;
 use log::{debug, info, trace, warn};
-use parsing::{Encapsulation, Frame};
+use tzsp::{Encapsulation, Frame};
 use pcap_file::pcap::{PcapHeader, PcapPacket, PcapWriter};
 use pcap_file::{DataLink, PcapError, TsResolution};
 use std::fs::File;
